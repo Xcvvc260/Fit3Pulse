@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a BLE, sleep tracking, backup, or build issue in Fit3Pulse
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please fill in the hardware and sideload details below so we can reproduce it accurately.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen.
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Galaxy Fit3 Firmware Version
+      placeholder: "e.g., R390XXU0AX..."
+    validations:
+      required: true
+  - type: input
+    id: ios_version
+    attributes:
+      label: iOS Version & iPhone Model
+      placeholder: "e.g., iOS 17.6 on iPhone 14 Pro"
+    validations:
+      required: true
+  - type: dropdown
+    id: sideload_method
+    attributes:
+      label: Sideload / Build Method
+      options:
+        - Sideloadly (Free Apple ID)
+        - AltStore / SideStore (Free Apple ID)
+        - Xcode (Free Personal Team)
+        - Xcode (Paid Apple Developer Program)
+    validations:
+      required: true
+  - type: textarea
+    id: gatt_logs
+    attributes:
+      label: BLE Event Log / GATT Notes
+      description: Paste relevant lines from the in-app BLE Event Log (Pulse tab) or nRF Connect if applicable.
+      render: text

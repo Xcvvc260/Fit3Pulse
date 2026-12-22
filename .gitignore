@@ -1,0 +1,12 @@
+build/
+DerivedData/
+Payload/
+*.ipa
+*.xcodeproj
+*.mobileprovision
+*.p12
+*.cer
+.DS_Store
+.env
+Fit3Pulse_Backup_*.json
+fit3pulse_data.json
