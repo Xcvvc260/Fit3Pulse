@@ -7,6 +7,8 @@ enum EstimatedNightState: String, CaseIterable, Identifiable {
     case elevatedHR = "Elevated HR"
     case awakeLike = "Awake-like"
 
+    var id: String { rawValue }
+
     var title: String {
         title(for: LocalizationManager.shared.language)
     }
